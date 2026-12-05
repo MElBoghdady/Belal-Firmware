@@ -2,9 +2,9 @@
   "schema": 1,
   "version": "0.4.9",
   "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin",
-  "size": 2858016,
+  "size": 2858176,
   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
   "mandatory": false,
-  "published": "2026-12-05T02:49:16Z",
+  "published": "2026-12-05T02:56:07Z",
   "notes": "deliberately wrong sha"
 }
