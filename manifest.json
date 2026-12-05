@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "version": "0.4.1",
+  "firmware_url": "https://github.com/MElBoghdady/MNO-Prayer-Clock-Firmware/releases/download/v0.4.1/firmware.bin",
+  "size": 2844864,
+  "sha256": "f559e6b7ecdb4ff0c9e841c28ff906c0aff1ba8e1698712584e4cad1d985d5bb",
+  "mandatory": false,
+  "published": "2026-12-05T01:58:55Z",
+  "notes": "First over-the-air test build: update status feedback, About/splash fixes, Developer page removed from release builds"
+}
