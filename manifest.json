@@ -1,17 +1,12 @@
 {
   "schema": 1,
   "version": "0.4.9",
-  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin?v=6bd21a7f212f",
-  "size": 2862272,
-  "sha256": "6bd21a7f212f3d2f07b494efc55a3a89861fef2b2f063fce95438a2e984dea86",
+  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin?v=306023a06165",
+  "size": 2863696,
+  "sha256": "306023a06165a79b5994476c2ef6910f42252104d70296ee8d4795607faee8d8",
   "mandatory": false,
-  "published": "2026-12-06T22:38:23Z",
-  "notes": "manifest that does not list this model",
-  "variants": {
-    "belal-lite": {
-      "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin?v=6bd21a7f212f",
-      "size": 2862272,
-      "sha256": "6bd21a7f212f3d2f07b494efc55a3a89861fef2b2f063fce95438a2e984dea86"
-    }
-  }
+  "published": "2026-12-06T22:45:59Z",
+  "notes": "manifest signed with the wrong key",
+  "signature": "AEQCIB3w1BW9wGjNbarqUbL6zCy8UunzwrazYnin2gkVIS7zAiA0UvOLGEWH8+nm/BIk3siEvk732A4VUusIiUYv9PSg1g==",
+  "signed_required": true
 }
