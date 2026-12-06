@@ -5,8 +5,8 @@
   "size": 2863600,
   "sha256": "154c1c6ebda40cac2fec7139737207a74b876500f19eef8e8d756658c69f306b",
   "mandatory": false,
-  "published": "2026-12-06T23:42:19Z",
+  "published": "2026-12-06T23:55:35Z",
   "notes": "image aborts before mark-valid (power cut in the probation window)",
-  "signature": "MEQCIQDpSpSd2l4pn3+4HdVXW/Mh/LnNuBizyw+ZYZoX/FTe7gIfeAPYGZGRN3ka6VkTIF0uEjkF6TTtGXGJhe+Id/Dmrw==",
+  "signature": "MEYCIQCySvXw1hPenrKJfhbyBW24wjmY83ybDPP6mKPULaQiDgIhAM6VPMTYvIeLpIGY4PgVGd2yrJF6hZM5emwHzWKk62iE",
   "signed_required": true
 }
