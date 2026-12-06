@@ -3,10 +3,10 @@
   "version": "0.4.9",
   "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin?v=306023a06165",
   "size": 2863696,
-  "sha256": "306023a06165a79b5994476c2ef6910f42252104d70296ee8d4795607faee8d8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
   "mandatory": false,
-  "published": "2026-12-06T22:45:59Z",
-  "notes": "manifest signed with the wrong key",
-  "signature": "AEQCIB3w1BW9wGjNbarqUbL6zCy8UunzwrazYnin2gkVIS7zAiA0UvOLGEWH8+nm/BIk3siEvk732A4VUusIiUYv9PSg1g==",
+  "published": "2026-12-06T23:13:05Z",
+  "notes": "deliberately wrong sha",
+  "signature": "MEYCIQDwKgy74/2OyIG1+NcIpmwRpdr43oXyp72watpc+2/feAIhAP0yRRFG3K2/IVwwGYMk07AfUVWZ09g7ogb3OqV3d4Iu",
   "signed_required": true
 }
