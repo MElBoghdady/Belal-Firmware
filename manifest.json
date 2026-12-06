@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "version": "0.4.9",
-  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/MNO-Prayer-Clock-Firmware/test/firmware.bin?v=306023a06165",
-  "size": 2863696,
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=0d09d5e07156",
+  "size": 2863152,
+  "sha256": "0d09d5e07156c0b9d8ea8985764e776d648279c024ad866ddceee8ebd4f18d75",
   "mandatory": false,
-  "published": "2026-12-06T23:13:05Z",
-  "notes": "deliberately wrong sha",
-  "signature": "MEYCIQDwKgy74/2OyIG1+NcIpmwRpdr43oXyp72watpc+2/feAIhAP0yRRFG3K2/IVwwGYMk07AfUVWZ09g7ogb3OqV3d4Iu",
+  "published": "2026-12-06T23:38:22Z",
+  "notes": "image aborts before mark-valid (power cut in the probation window)",
+  "signature": "MEUCIQDgk5FJqmnE6gccVnm8Wz4sKO/+TzSDw7vp5C1YsMPjLgIgdQSJnbphrVHf1g4nZtuk22bacto+lKSl6cMIpaTZwp8=",
   "signed_required": true
 }
