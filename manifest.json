@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.4.2",
-  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=42131ce46712",
-  "size": 2864016,
-  "sha256": "42131ce46712daf431d8805670c6d0d0fde187a39c3856bbf5f7c14038add824",
+  "version": "0.5.9",
+  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=779f7526a43d",
+  "size": 2864896,
+  "sha256": "779f7526a43dcee1e14cde582486650399e287ac6519cce6e2ad868ee91f119f",
   "mandatory": false,
-  "published": "2026-12-07T00:07:16Z",
-  "notes": "bench channel reset: nothing on offer",
-  "signature": "MEUCIEHK4PtxyTUoWt2A8jmajgbs3IeNUBPaty1DbZEeJYsBAiEAgkTycp+0Isogi63ulTg0dF8ufW0wuJL0DMZ6IrXjnBk=",
+  "published": "2026-12-07T01:28:32Z",
+  "notes": "clean channel check",
+  "signature": "MEYCIQDXGOgbVjDs7CPMFcqfWRatflE7I5vEjpcyV2B/Pt7RGwIhAO2gFhq9mphXMwhyJyFaMMmTeQUh/pCswCJ694X8VY/s",
   "signed_required": true
 }
