@@ -5,8 +5,8 @@
   "size": 2864896,
   "sha256": "779f7526a43dcee1e14cde582486650399e287ac6519cce6e2ad868ee91f119f",
   "mandatory": false,
-  "published": "2026-12-07T13:47:51Z",
+  "published": "2026-12-07T14:00:21Z",
   "notes": "clean channel check",
-  "signature": "MEUCIQD/wCSajPvWABwPRAO+cFs2Rhdkh8TYJGnangQrq6xNtwIgJ8B8PgKfIjnaWoVr39QN4MemSMpHYUwv1O3zvAIIAdc=",
+  "signature": "MEYCIQCJ/m9/HHTkZh8PfcZ8g9nnZPn9nQOLHwFXFh5G4NDsEgIhAISSt4g8IlvQHK1G4QcHJPZw95jH4GHHbB0CLjcwdcxS",
   "signed_required": true
 }
