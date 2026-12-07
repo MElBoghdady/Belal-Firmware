@@ -5,8 +5,8 @@
   "size": 2864896,
   "sha256": "779f7526a43dcee1e14cde582486650399e287ac6519cce6e2ad868ee91f119f",
   "mandatory": false,
-  "published": "2026-12-07T01:28:32Z",
-  "notes": "clean channel check",
-  "signature": "MEYCIQDXGOgbVjDs7CPMFcqfWRatflE7I5vEjpcyV2B/Pt7RGwIhAO2gFhq9mphXMwhyJyFaMMmTeQUh/pCswCJ694X8VY/s",
+  "published": "2026-12-07T02:14:23Z",
+  "notes": "good download that restarts at 40 %",
+  "signature": "MEUCIDTciBpwhhnXcHLO94znLHE322irToS6NA/8zXZXkowKAiEAiL0GMuFrX1F7+10CSSh3Q4J9c7swAWjIQgqoJCwI/F4=",
   "signed_required": true
 }
