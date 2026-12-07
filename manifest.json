@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "version": "0.5.9",
-  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=779f7526a43d",
+  "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=c7a3e9c78db5",
   "size": 2864896,
-  "sha256": "779f7526a43dcee1e14cde582486650399e287ac6519cce6e2ad868ee91f119f",
+  "sha256": "c7a3e9c78db553df9c9c12203d5e710a5d4fe7e49e3b23f8c1833efc6439c190",
   "mandatory": false,
-  "published": "2026-12-07T14:00:21Z",
-  "notes": "clean channel check",
-  "signature": "MEYCIQCJ/m9/HHTkZh8PfcZ8g9nnZPn9nQOLHwFXFh5G4NDsEgIhAISSt4g8IlvQHK1G4QcHJPZw95jH4GHHbB0CLjcwdcxS",
+  "published": "2026-12-07T14:07:30Z",
+  "notes": "manifest signed with the wrong key",
+  "signature": "AEYCIQC07I13yigkCmcIx4OkaFJTGzf7zECk1MpiFYnpw7ZRjgIhAOdb75WtZTjyE67TSz3aZ0WlRKOLu+Xe8Wpt2pbOGdOX",
   "signed_required": true
 }
