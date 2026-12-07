@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "version": "0.4.1",
-  "firmware_url": "https://github.com/MElBoghdady/MNO-Prayer-Clock-Firmware/releases/download/v0.4.1/firmware.bin",
-  "size": 2844928,
-  "sha256": "98bc33139dfe362396d241e891b41c3c7ea818aba619e3dcb8b898391928ca00",
+  "version": "0.5.0",
+  "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.0/firmware-belal-pro.bin",
+  "size": 2860832,
+  "sha256": "1b09c9b5315f975deea1dde00c24d95a993e8c2d9d005fc2308a9ba999a40d27",
   "mandatory": false,
-  "published": "2026-12-05T02:07:21Z",
-  "notes": "0.4.1 follow GitHub release-asset redirect when downloading"
+  "published": "2026-12-07T00:28:20Z",
+  "signature": "MEUCIQDQW9VpH0H0VyqPm2bsbGhZpqli4FeDIqhhfN+3TxSvgAIge4gFpVHUw3iwE3/wQDpprVW80lh65tayMVbyATuWZvs=",
+  "signed_required": true,
+  "variants": {
+    "belal-pro": {
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.0/firmware-belal-pro.bin",
+      "size": 2860832,
+      "sha256": "1b09c9b5315f975deea1dde00c24d95a993e8c2d9d005fc2308a9ba999a40d27",
+      "signature": "MEUCIQDQW9VpH0H0VyqPm2bsbGhZpqli4FeDIqhhfN+3TxSvgAIge4gFpVHUw3iwE3/wQDpprVW80lh65tayMVbyATuWZvs="
+    },
+    "belal": {
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.0/firmware-belal.bin",
+      "size": 2852528,
+      "sha256": "73e1faf06b85f41a6bf9a4284520e3b96903f4efcec5ca2837699c91e55acaa2",
+      "signature": "MEQCIEW/SRWOh3p7Z9HNzmFJ1ycMO14WlQJSiiqiRFdY1zvCAiAFMOn/DxqkKgFkcRgkKqL7gOeFFfgTntaTs1TAuYSQwA=="
+    },
+    "belal-lite": {
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.0/firmware-belal-lite.bin",
+      "size": 1767936,
+      "sha256": "5e322337723ad2f0bd495d250d5a66123c100a0e9234bc32a79c74359358703b",
+      "signature": "MEUCICI2aPE4JLhx+4ik5XvN19kiO+aDghmXw+Z993r+MTj4AiEA9ZLfk9Zs47XglE5IOMnOP6OjfLCKlClRIGJQOAbnJCc="
+    }
+  },
+  "notes": "First signed release. One image per model: belal-pro, belal (no light ring), belal-lite (no UI). A clock refuses any update whose manifest is not signed by the release key, and refuses an image built for another model. Update checks now report an unset clock as such instead of \"connection refused\"."
 }
