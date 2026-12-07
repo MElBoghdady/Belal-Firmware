@@ -5,8 +5,15 @@
   "size": 2864896,
   "sha256": "c7a3e9c78db553df9c9c12203d5e710a5d4fe7e49e3b23f8c1833efc6439c190",
   "mandatory": false,
-  "published": "2026-12-07T14:15:42Z",
-  "notes": "manifest signed with the wrong key",
-  "signature": "AEYCIQCO8K1645xe9pQ59cFF19ZcJMIUxUD4zclO8V5AeEyxdAIhAKBvI6ZreKDYsrolwxsLr8a2SOAOnc3oeqJKBN3BQmam",
-  "signed_required": true
+  "published": "2026-12-07T14:16:55Z",
+  "notes": "manifest that does not list this model",
+  "signature": "MEYCIQC95z0p6scoO2I+UJJ0WXu6X3pRNprk3faTs+hDCFV21gIhAL7K8vnxw1kdp+eCe7cBKpIr/U8a+FiqSptMksp52bq5",
+  "signed_required": true,
+  "variants": {
+    "belal-lite": {
+      "firmware_url": "https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/test/firmware.bin?v=c7a3e9c78db5",
+      "size": 2864896,
+      "sha256": "c7a3e9c78db553df9c9c12203d5e710a5d4fe7e49e3b23f8c1833efc6439c190"
+    }
+  }
 }
