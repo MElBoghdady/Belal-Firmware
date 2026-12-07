@@ -5,8 +5,8 @@
   "size": 2864896,
   "sha256": "c7a3e9c78db553df9c9c12203d5e710a5d4fe7e49e3b23f8c1833efc6439c190",
   "mandatory": false,
-  "published": "2026-12-07T14:09:15Z",
+  "published": "2026-12-07T14:13:34Z",
   "notes": "manifest signed with the wrong key",
-  "signature": "AEUCIQDsc9QoQyvgUG5nqiVrUcRPAHpwZ/Dcw6m6xJo6r6yCqQIgSniHTtoljAMIwf7zPhV4sHCvKz0jcG7rIQdwtWlhai0=",
+  "signature": "AEYCIQDrx3GllPC2ThPCsuSUsFgJYsMDNBK1LzANyn1kPT5W4gIhAIwwaacmJZX6mnYPn/s4zL07AzANO+ilT9MtEkzPSa5R",
   "signed_required": true
 }
