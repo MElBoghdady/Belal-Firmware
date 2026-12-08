@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "version": "0.5.2",
-  "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-pro.bin",
+  "version": "0.5.3",
+  "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-pro.bin",
   "size": 2861760,
-  "sha256": "7e0c65f55bea2ed419b0d9a713e303af17a27caa1eff6f46d72caeff6c9410da",
+  "sha256": "07c7a8510ffbe491e18b9fdda459b272b706254d96cd759e5a529a3b806430dc",
   "mandatory": false,
-  "published": "2026-12-08T21:07:24Z",
-  "signature": "MEUCIQCVeW6I9M4633BvNhZprnrJodVE0dXaS5jSKaO8eHvFiwIgMQE6h1qZN1gLLLc+T3BiyMeIkc0lYHuwlpIb9GPgY4o=",
+  "published": "2026-12-08T21:55:54Z",
+  "signature": "MEQCIDP1FPZGg7ETYDtxYKCuy0HqFRP4YDzc2flxOGHPuD42AiBL/r8zB0rYjriIpw0GpNWoe3kJ8nd2gdUAMp1TaS6IGw==",
   "signed_required": true,
   "variants": {
     "belal-pro": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-pro.bin",
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-pro.bin",
       "size": 2861760,
-      "sha256": "7e0c65f55bea2ed419b0d9a713e303af17a27caa1eff6f46d72caeff6c9410da",
-      "signature": "MEUCIQCVeW6I9M4633BvNhZprnrJodVE0dXaS5jSKaO8eHvFiwIgMQE6h1qZN1gLLLc+T3BiyMeIkc0lYHuwlpIb9GPgY4o="
+      "sha256": "07c7a8510ffbe491e18b9fdda459b272b706254d96cd759e5a529a3b806430dc",
+      "signature": "MEQCIDP1FPZGg7ETYDtxYKCuy0HqFRP4YDzc2flxOGHPuD42AiBL/r8zB0rYjriIpw0GpNWoe3kJ8nd2gdUAMp1TaS6IGw=="
     },
     "belal": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal.bin",
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal.bin",
       "size": 2852128,
-      "sha256": "93abc832bb0dbae987e9a5165e546f9bdbcd272d151f93c5538455c6dfb6fbed",
-      "signature": "MEYCIQCUyDlhI3Zhi+W5FEUfUEmP3RcCnwMHNINLYA7sBM6WigIhAOfPdbMtSIAduVE4lbMv4L6s/VewntdRZGSQrY1z+BZ/"
+      "sha256": "3ff564627c7438873670123b9f81f5630a1576c9aaf2c3f0250678e9574b463a",
+      "signature": "MEYCIQCAbeAE+h9/Mo/GofFLHjZrfPLw+zT8ymEXvhBcef56NAIhANXy12oxAd4myxd37E5ZfW6whTDzkjQmyz6E782CsMA6"
     },
     "belal-lite": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-lite.bin",
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-lite.bin",
       "size": 1768848,
-      "sha256": "b9f5c27bd268c83d859eab667e1908b4620e03908e1b63628b8dd74f34cea6d4",
-      "signature": "MEUCICD9YffZWbpk+oyStxrCP9lu7hd/6wXPgbW9dq7F51ddAiEApqDNPnJKnCih+hD3ADbc8Q4NN6cphTkBdP0a5vVaZho="
+      "sha256": "390cbc0bc8abe662232409d6194055c915dad1c617de7f904ade31ab8e51a5d8",
+      "signature": "MEUCIE5QTI4dtKS3EnCb09YFijzYzOLJArCABHsiDBS80RpEAiEAiWCb6fwieZTqecPFjAAR9Bb4dbyqBtAbpPIjztBTecQ="
     }
   },
-  "notes": "Fix Kids-Mode away from the portal; fix summer Fajr/Isha offline times"
+  "notes": "Company org migration: OTA repo moved to MNO-Works. No functional change vs 0.5.2."
 }
