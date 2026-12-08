@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "version": "0.5.1",
-  "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.1/firmware-belal-pro.bin",
-  "size": 2861680,
-  "sha256": "0bd7ba42927d058b82c996f676a2d917d433211a877ace631bfce44b28c839bc",
+  "version": "0.5.2",
+  "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-pro.bin",
+  "size": 2861760,
+  "sha256": "7e0c65f55bea2ed419b0d9a713e303af17a27caa1eff6f46d72caeff6c9410da",
   "mandatory": false,
-  "published": "2026-12-07T01:10:52Z",
-  "signature": "MEQCIDoaGge4gW0p7Vfybi/MFIifSDUZdMZ1/AxQRFieXH5ZAiBOdOCgM00x86IkocoIjTDtq2LS+kUWUxmXI1J2XdEMQw==",
+  "published": "2026-12-08T21:07:24Z",
+  "signature": "MEUCIQCVeW6I9M4633BvNhZprnrJodVE0dXaS5jSKaO8eHvFiwIgMQE6h1qZN1gLLLc+T3BiyMeIkc0lYHuwlpIb9GPgY4o=",
   "signed_required": true,
   "variants": {
     "belal-pro": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.1/firmware-belal-pro.bin",
-      "size": 2861680,
-      "sha256": "0bd7ba42927d058b82c996f676a2d917d433211a877ace631bfce44b28c839bc",
-      "signature": "MEQCIDoaGge4gW0p7Vfybi/MFIifSDUZdMZ1/AxQRFieXH5ZAiBOdOCgM00x86IkocoIjTDtq2LS+kUWUxmXI1J2XdEMQw=="
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-pro.bin",
+      "size": 2861760,
+      "sha256": "7e0c65f55bea2ed419b0d9a713e303af17a27caa1eff6f46d72caeff6c9410da",
+      "signature": "MEUCIQCVeW6I9M4633BvNhZprnrJodVE0dXaS5jSKaO8eHvFiwIgMQE6h1qZN1gLLLc+T3BiyMeIkc0lYHuwlpIb9GPgY4o="
     },
     "belal": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.1/firmware-belal.bin",
-      "size": 2852032,
-      "sha256": "e33436a8df8042cc38019bd6c5752e48f12705425c953859c286283312284cae",
-      "signature": "MEQCIAoAKzglQF9+CEE3ITecLRDvE/zQoE9aq8ApM0qVTEFUAiB9tQA+IpLFuzlL1IhTKkFG/Du8fMgyrcqAGK5i4iUKbQ=="
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal.bin",
+      "size": 2852128,
+      "sha256": "93abc832bb0dbae987e9a5165e546f9bdbcd272d151f93c5538455c6dfb6fbed",
+      "signature": "MEYCIQCUyDlhI3Zhi+W5FEUfUEmP3RcCnwMHNINLYA7sBM6WigIhAOfPdbMtSIAduVE4lbMv4L6s/VewntdRZGSQrY1z+BZ/"
     },
     "belal-lite": {
-      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.1/firmware-belal-lite.bin",
-      "size": 1768752,
-      "sha256": "7ccf0d3f7dd9311f9af8cceec509800c679da36dc90e7c7c230b6ddb80d6c517",
-      "signature": "MEYCIQDIlPpZxDgnq5JoUiiGNpMWGe9XgdlwoYU5gX4OMQS+CAIhAJKzmji/ZfWuNJgBN48gZ+N/8lluDJC4IGfKutMpYHBd"
+      "firmware_url": "https://github.com/MElBoghdady/Belal-Firmware/releases/download/v0.5.2/firmware-belal-lite.bin",
+      "size": 1768848,
+      "sha256": "b9f5c27bd268c83d859eab667e1908b4620e03908e1b63628b8dd74f34cea6d4",
+      "signature": "MEUCICD9YffZWbpk+oyStxrCP9lu7hd/6wXPgbW9dq7F51ddAiEApqDNPnJKnCih+hD3ADbc8Q4NN6cphTkBdP0a5vVaZho="
     }
   },
-  "notes": "Belal and Belal Lite no longer show light controls they have no ring for: no bulb beside prayers, no Light switch, no light lead/after card, in the app and on the clock. A unit that previously ran Pro firmware now has its stored light preferences clamped to sound. The About lockup is centred on models without the PRO badge."
+  "notes": "Fix Kids-Mode away from the portal; fix summer Fajr/Isha offline times"
 }
