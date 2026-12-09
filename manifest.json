@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "version": "0.5.3",
-  "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-pro.bin",
-  "size": 2861760,
-  "sha256": "07c7a8510ffbe491e18b9fdda459b272b706254d96cd759e5a529a3b806430dc",
+  "version": "0.5.4",
+  "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.4/firmware-belal-pro.bin",
+  "size": 2861824,
+  "sha256": "a6fb8ee9dd611957720dced77b8751c6d463111199c9a8e6887701fb8b8bc62a",
   "mandatory": false,
-  "published": "2026-12-08T21:55:54Z",
-  "signature": "MEQCIDP1FPZGg7ETYDtxYKCuy0HqFRP4YDzc2flxOGHPuD42AiBL/r8zB0rYjriIpw0GpNWoe3kJ8nd2gdUAMp1TaS6IGw==",
+  "published": "2026-12-09T10:29:12Z",
+  "signature": "MEUCIQDaY2WQhgTxXPvAJQZGOjYpfNU31p2u0AM7FqLR14arvgIgNkD/dkp/BPSEkf0g0xnQT8ayCNT5Sobbz+sTEgQ/9ZQ=",
   "signed_required": true,
   "variants": {
     "belal-pro": {
-      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-pro.bin",
-      "size": 2861760,
-      "sha256": "07c7a8510ffbe491e18b9fdda459b272b706254d96cd759e5a529a3b806430dc",
-      "signature": "MEQCIDP1FPZGg7ETYDtxYKCuy0HqFRP4YDzc2flxOGHPuD42AiBL/r8zB0rYjriIpw0GpNWoe3kJ8nd2gdUAMp1TaS6IGw=="
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.4/firmware-belal-pro.bin",
+      "size": 2861824,
+      "sha256": "a6fb8ee9dd611957720dced77b8751c6d463111199c9a8e6887701fb8b8bc62a",
+      "signature": "MEUCIQDaY2WQhgTxXPvAJQZGOjYpfNU31p2u0AM7FqLR14arvgIgNkD/dkp/BPSEkf0g0xnQT8ayCNT5Sobbz+sTEgQ/9ZQ="
     },
     "belal": {
-      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal.bin",
-      "size": 2852128,
-      "sha256": "3ff564627c7438873670123b9f81f5630a1576c9aaf2c3f0250678e9574b463a",
-      "signature": "MEYCIQCAbeAE+h9/Mo/GofFLHjZrfPLw+zT8ymEXvhBcef56NAIhANXy12oxAd4myxd37E5ZfW6whTDzkjQmyz6E782CsMA6"
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.4/firmware-belal.bin",
+      "size": 2852192,
+      "sha256": "2ff648e35934b77c494b426cc23c83a1b1e95579b0e035ffffc7def8debbef39",
+      "signature": "MEUCIEBZgmvMcxJloeA6QdLBRzIJAVTvaiAm4yI4nu/2sjoGAiEA8fk1nL2IQhsSB5NcqCnLsjaQ7X2ltOHwx4XZ8zWHWSQ="
     },
     "belal-lite": {
-      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.3/firmware-belal-lite.bin",
+      "firmware_url": "https://github.com/MNO-Works/Belal-Firmware/releases/download/v0.5.4/firmware-belal-lite.bin",
       "size": 1768848,
-      "sha256": "390cbc0bc8abe662232409d6194055c915dad1c617de7f904ade31ab8e51a5d8",
-      "signature": "MEUCIE5QTI4dtKS3EnCb09YFijzYzOLJArCABHsiDBS80RpEAiEAiWCb6fwieZTqecPFjAAR9Bb4dbyqBtAbpPIjztBTecQ="
+      "sha256": "c93c1ad98fc9cd5f75eeb751a800a0e722dcbd6facdc284a0f27eac18fb13765",
+      "signature": "MEUCIQCG70VYaES5NGQnQsXuj1G3Wnb4BT6QK6f+XfPoywu3bQIgMn8NBpU8b8TPwraEvEWsLIYhVVPFpUn0VEvUX3MFi9s="
     }
   },
-  "notes": "Company org migration: OTA repo moved to MNO-Works. No functional change vs 0.5.2."
+  "notes": "Bug fixes and stability improvements."
 }

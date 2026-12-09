@@ -9,7 +9,7 @@ firmware source repository, together with the matching GitHub Release.
 ## Layout
 
 - `manifest.json` -- what the clock polls. Stable URL:
-  `https://raw.githubusercontent.com/MElBoghdady/Belal-Firmware/main/manifest.json`
+  `https://raw.githubusercontent.com/MNO-Works/Belal-Firmware/main/manifest.json`
 - **Releases** -- one per firmware version, each carrying one image per model:
   `firmware-belal-pro.bin`, `firmware-belal.bin`, `firmware-belal-lite.bin`. Immutable; the
   manifest points at the newest ones. A clock reads its own entry in `variants` (by
